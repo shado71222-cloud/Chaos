@@ -1,0 +1,151 @@
+﻿<!DOCTYPE html>
+
+<html lang="en" xmlns="http://www.w3.org/1999/xhtml">
+<head>
+	<meta name="viewport" content="=width=device-width"/>
+	<title>Chaos with a capital C</title>
+	<style>
+		h1 {font-family:'comic sans MS';}
+		td {text-align:center;}
+		.basic {text-align:center;color:black;}
+		#a1{letter-spacing:7px;color:white;border:4px dotted black;text-align:center;padding-top:10px;padding-bottom:10px;}
+		.b1{position:absolute;top:29.5%;left:50%;}
+		.br1{
+			opacity:0.6 !important;
+			position:fixed;
+			left:0;
+			top:0;
+			z-index:-1;
+			width:100%;
+			height:auto;
+		}
+		.sub{background-color:rgb(192,0,2);color:white;border:none;height:42px;width:140px;border-radius:3px;cursor:grab;position:absolute;top:12%;
+			 left:80%;font-size:18px;text-align:center;transition:opacity 0.4s position 0.4s;}
+		.sub:hover{opacity:0;position:absolute;top:12%;left:70%;}
+	</style>
+	<link rel="stylesheet" href="mainpull.css"/>
+</head>
+<body bgcolor="black" style="font-size:25px">
+	<img src="photos/cats.jpeg" class="br1" />
+	<h1 class="basic" style="color:red;background-color:blue;font-size:30px;width:470px;margin:auto">
+		welcome to the madness
+	</h1>
+	<p class="basic" style="opacity:0.5;position:relative;top:3%;">
+		hello &nbsp; everyone <br />
+		i want to die.
+	</p>
+	<p id="a1">
+		why am i still trying
+	</p>
+	<font color="red" size="3">
+		AAAA
+	</font>
+	<br />
+	<div id="secret-box">
+	<input type="checkbox" /> <input type="checkbox" /> <input type="checkbox"/> <input type="checkbox" /> 
+	<input type="checkbox" /> <input type="checkbox" /> <input type="checkbox" />
+	</div>
+	<br />
+	<img src="photos/cat.jpeg" width="30%" height="60" />
+	<img src="photos/rat.jpg" width="100" height="100" />
+	<a href="photos/rat.jpg" style="opacity:0.001;" target="_blank">find the rat</a>
+	<br />
+	<a href="https://matias.me/nsfw/"> trust </a>
+	<form action="https://www.google.co.il/search">
+		<input type="text" name="q" />
+		<input type="submit" formtarget="_blank" />
+	</form>
+	<table border="4" width="300" height="85">
+		<tr>
+			<th>action</th>
+			<th>result</th>
+		</tr>
+		<tr>
+			<td>be born</td>
+			<td>waaa</td>
+		</tr>
+		<tr>
+			<td>be sad</td>
+			<td>aint we all</td>
+		</tr>
+		<tr>
+			<td colspan="2">SUFFER</td>
+		</tr>
+		<tr>
+			<td>sucide</td>
+			<td>profit?</td>
+		</tr>
+	</table>
+	<svg width="300" height="200" style="background-color:white;transform:scale(1.2,1.2);margin-left:10%;margin-top:20px;margin-bottom:20px;	">
+		<!--<circle cx="150" cy="25" r="25"/>-->
+		<!--<rect width="15" height="25" x=250 y="140"/>-->
+		<polygon points="100,130,200,130,150,40" fill="none" stroke="blue" stroke-width="10" />
+		<polygon points="100,70,200,70,150,160" fill="none" stroke="blue" stroke-width="10" />
+		<line x1="0" y1="20" x2="300" y2="20" stroke="blue" stroke-width="15" />
+		<line x1="0" y1="180" x2="300" y2="180" stroke="blue" stroke-width="15" />
+	</svg>
+	<p class="b1">
+		help
+	</p>
+	<p class="b1">
+		i am
+	</p>
+	<p class="b1">
+		stuck
+	</p>
+	<p class="b1">
+		in this
+	</p>
+	<p class="b1">
+		place
+	</p>
+	<br />
+	<input onclick="x()" type="button" value="button!" />
+<script>
+		function x()
+	   {
+			// ai did this part: We use a Blob here because browsers block external worker files when running locally (file://)
+			const blob = new Blob(['onmessage = function (x1) { postMessage(x1.data + "gl"); }'], {type: "text/javascript"});
+			let y1 = new Worker (URL.createObjectURL(blob));
+			y1.onmessage = function (z1) { alert(z1.data); }
+			y1.postMessage("sure...");}
+
+		// Secret Checkbox Logic
+		const boxContainer = document.getElementById('secret-box');
+		const boxes = boxContainer.querySelectorAll('input[type="checkbox"]');
+		const secretAudio = new Audio('secret.mp3');
+		secretAudio.loop = false;
+
+		boxes.forEach(box => {
+			box.addEventListener('change', () => {
+				// Check if 3, 4, and 7 are checked (indices 2, 3, 6) AND others are unchecked
+				if (boxes[2].checked && boxes[3].checked && boxes[6].checked &&
+					!boxes[0].checked && !boxes[1].checked && !boxes[4].checked && !boxes[5].checked) {
+					document.body.style.backgroundColor = "darkred";
+					secretAudio.play().catch(e => alert("Audio error: " + e));
+				} else {
+					document.body.style.backgroundColor = "black";
+					secretAudio.pause();
+					secretAudio.currentTime = 0;
+				}
+			});
+		});
+	</script>
+	<button class="sub" onclick="window.open('https://gifdb.com/images/high/elmo-fire-chaos-pudgy-penguins-9frrh3kn57ncnth4.gif')"> SUBSCRIBE</button>
+<br />	<a href="animation.html" target="_blank" ><img src="photos/nature.jpeg" /></a>
+	<select>
+		<option>1</option>
+		<option>2</option>
+		<option>3</option>
+		<option>4</option>
+		<option>5</option>
+	</select>
+	<div class="bot-nav">
+	<a href="fubow.html" target="_blank" style="position:absolute; top: 40%; right:5%;"> click me	</a>
+	<a href="#buttom" onclick="event.preventDefault(); document.getElementById('buttom').scrollIntoView({behavior: 'smooth'});" style="position:absolute; top:1%; right:1%;"> weeeee </a>
+	<br><a href="moodp.html" target="_blank"> moodtest </a> </br> 
+	<a href="calc.html" target="_blank"> stupid calculator </a>
+	</div>
+	<div id="buttom"></div>
+</body>
+</html>

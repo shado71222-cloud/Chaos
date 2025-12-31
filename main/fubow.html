@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>get fucked</title>
+    <style>
+        .br1 {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            z-index: -1;
+            opacity: 0.6;
+        }
+        
+    </style>
+    <script>
+function red() {
+    document.getElementById("startBtn").style.display = "none";
+    document.getElementById("main").innerHTML = `<img src="photos/rainbow.jpg" class="br1" />
+<h6 style="margin: 0;"> fa<br> fa<br> fa</h6>
+<h4 style="margin: 0;"> faaa<br>faaa<br>faaa</h4>
+<h2 style="margin: 0;"> faaaaaaaaaaaaaaaaaa</h2>
+<h1 style="font-size:60px;margin: 0;"> <span style="color: red;">f</span><span style="color: orange;">u</span><span style="color: yellow;">c</span><span style="color: green;">k</span> <span style="color: blue;">y</span><span style="color: indigo;">o</span><span style="color: violet;">u</span><span style="color: rgb(225, 122, 235);">u</span><span style="color: rgb(206, 93, 196);">u</span></h1>`;
+    document.getElementById("song").play().catch(e => alert(e));
+}
+</script>
+</head>
+<body>
+ <h1></h1>
+    <button id="startBtn" style="position:absolute;top:40%;left:40%; color: rgb(0, 0, 0);
+    text-decoration: none;
+    margin: 3px;
+    background-color: #f71000;
+    width: 200px;
+    height: 200px;
+    padding: 5px;
+    border-radius: 5px;
+    border: 4px solid black;
+    border-radius: 50%;"
+     onclick="red()">DONT CLCK ME YOU BITCH!</button>
+	<p id="main"></p>
+
+<audio id="song">
+    <source src="song.mp3" type="audio/mpeg">
+</audio>
+
+
+</body>
+</html>
